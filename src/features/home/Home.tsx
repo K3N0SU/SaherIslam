@@ -86,7 +86,7 @@ export default function Home() {
                 <Timer size={22} />
                 <div>
                   <div className="text-xs opacity-80">Next prayer</div>
-                  <div className="font-bold">{PRAYER_LABEL[np.name].en} <span className="arabic font-normal">{PRAYER_LABEL[np.name].ar}</span> · {fmtTime(np.time)}</div>
+                  <div className="font-bold">{PRAYER_LABEL[np.name].en} <bdi className="arabic font-normal">{PRAYER_LABEL[np.name].ar}</bdi> · <bdi>{fmtTime(np.time)}</bdi></div>
                 </div>
                 <div className="ml-2 rounded-xl bg-white/20 px-2.5 py-1 font-mono text-sm font-bold">{fmtCountdown(np.time.getTime() - now)}</div>
               </Link>
